@@ -1,0 +1,57 @@
+h1{
+    color:white;
+    Display:inline-block;
+}
+li,ul{
+    display:inline;
+  
+}
+ul{
+    margin-left:70%;
+    color:white;
+}
+body{
+    background-image:url("coffee.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.one{
+    margin-left:65%;
+    font-size :45px;
+    
+}
+h2{
+    color:yellow;
+    margin-bottom:0px;
+    text-align:center;
+}
+h3{
+    color:yellow;
+    font-size:55px;
+    margin-top:0px;
+    margin-left:19%;
+    
+}
+p{
+    color:white;
+    font-size:20px;
+    text-align:center;
+    margin-left:15%;
+
+}
+h4{
+    
+    border-size:20px;
+    background-color:orange;
+    color:white;
+    border-color:orange;
+    border-style:solid;
+    display:inline-block;
+    padding:10px;
+    padding-right:40px;
+    margin-left:15%;
+    margin-top:0px;
+}
